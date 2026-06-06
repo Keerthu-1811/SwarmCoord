@@ -1,0 +1,366 @@
+********************************************************************************
+*                    ENHANCED SWARM COORDINATION SIMULATOR                     *
+*                    (Task Priorities & Interactive Mode)                      *
+********************************************************************************
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [##########]         | 100%    | 0        | INITIALIZING   
+S-02  | [########--]         |  85%    | 0        | INITIALIZING   
+S-03  | [#######---]         |  70%    | 0        | INITIALIZING   
+S-04  | [#####-----]         |  55%    | 0        | INITIALIZING   
+================================================================================
+
+--- Step 1 of 15 ---
+
+>>> New Task #1 Announced! | PRIORITY: 1/10 <<<
+Agent 1 says: I'll take it for a cost of 0
+Agent 2 says: I'll take it for a cost of 31
+Agent 3 says: I'll take it for a cost of 62
+Agent 4 says: I'll take it for a cost of 93
+>>> WINNER: Task #1 assigned to Agent 1 <<<
+
+>> Total Work Done: 1 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#########-]         |  97%    | 1        | FLEET_BALANCE  
+S-02  | [########--]         |  84%    | 0        | FLEET_BALANCE  
+S-03  | [######----]         |  69%    | 0        | FLEET_BALANCE  
+S-04  | [#####-----]         |  54%    | 0        | FLEET_BALANCE  
+================================================================================
+
+--- Step 2 of 15 ---
+
+>>> New Task #2 Announced! | PRIORITY: 4/10 <<<
+Agent 1 says: I'll take it for a cost of 5
+Agent 2 says: I'll take it for a cost of 22
+Agent 3 says: I'll take it for a cost of 43
+Agent 4 says: I'll take it for a cost of 63
+>>> WINNER: Task #2 assigned to Agent 1 <<<
+
+>> Total Work Done: 2 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#########-]         |  92%    | 2        | FLEET_BALANCE  
+S-02  | [########--]         |  83%    | 0        | FLEET_BALANCE  
+S-03  | [######----]         |  68%    | 0        | FLEET_BALANCE  
+S-04  | [#####-----]         |  53%    | 0        | FLEET_BALANCE  
+================================================================================
+
+--- Step 3 of 15 ---
+
+>>> New Task #3 Announced! | PRIORITY: 2/10 <<<
+Agent 1 says: I'll take it for a cost of 13
+Agent 2 says: I'll take it for a cost of 21
+Agent 3 says: I'll take it for a cost of 41
+Agent 4 says: I'll take it for a cost of 60
+>>> WINNER: Task #3 assigned to Agent 1 <<<
+
+>> Total Work Done: 3 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [########--]         |  85%    | 3        | STEADY_STATE   
+S-02  | [########--]         |  82%    | 0        | STEADY_STATE   
+S-03  | [######----]         |  67%    | 0        | STEADY_STATE   
+S-04  | [#####-----]         |  52%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 4 of 15 ---
+
+>>> New Task #4 Announced! | PRIORITY: 1/10 <<<
+Agent 1 says: I'll take it for a cost of 27
+Agent 2 says: I'll take it for a cost of 26
+Agent 3 says: I'll take it for a cost of 49
+Agent 4 says: I'll take it for a cost of 71
+>>> WINNER: Task #4 assigned to Agent 2 <<<
+
+>> Total Work Done: 4 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#######---]         |  78%    | 3        | STEADY_STATE   
+S-02  | [#######---]         |  79%    | 1        | STEADY_STATE   
+S-03  | [######----]         |  66%    | 0        | STEADY_STATE   
+S-04  | [#####-----]         |  51%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 5 of 15 ---
+
+>>> New Task #5 Announced! | PRIORITY: 3/10 <<<
+Agent 1 says: I'll take it for a cost of 28
+Agent 2 says: I'll take it for a cost of 24
+Agent 3 says: I'll take it for a cost of 38
+Agent 4 says: I'll take it for a cost of 55
+>>> WINNER: Task #5 assigned to Agent 2 <<<
+
+>> Total Work Done: 5 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#######---]         |  71%    | 3        | STEADY_STATE   
+S-02  | [#######---]         |  74%    | 2        | STEADY_STATE   
+S-03  | [######----]         |  65%    | 0        | STEADY_STATE   
+S-04  | [#####-----]         |  50%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 6 of 15 ---
+
+>>> New Task #6 Announced! | PRIORITY: 7/10 <<<
+Agent 1 says: I'll take it for a cost of 24
+Agent 2 says: I'll take it for a cost of 21
+Agent 3 says: I'll take it for a cost of 26
+Agent 4 says: I'll take it for a cost of 37
+>>> WINNER: Task #6 assigned to Agent 2 <<<
+
+>> Total Work Done: 6 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [######----]         |  64%    | 3        | STEADY_STATE   
+S-02  | [######----]         |  67%    | 3        | STEADY_STATE   
+S-03  | [######----]         |  64%    | 0        | STEADY_STATE   
+S-04  | [####------]         |  49%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 7 of 15 ---
+
+>>> New Task #7 Announced! | PRIORITY: 6/10 <<<
+Agent 1 says: I'll take it for a cost of 32
+Agent 2 says: I'll take it for a cost of 29
+Agent 3 says: I'll take it for a cost of 29
+Agent 4 says: I'll take it for a cost of 41
+>>> WINNER: Task #7 assigned to Agent 2 <<<
+
+>> Total Work Done: 7 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#####-----]         |  57%    | 3        | STEADY_STATE   
+S-02  | [#####-----]         |  58%    | 4        | STEADY_STATE   
+S-03  | [######----]         |  63%    | 0        | STEADY_STATE   
+S-04  | [####------]         |  48%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 8 of 15 ---
+
+>>> New Task #8 Announced! | PRIORITY: 6/10 <<<
+Agent 1 says: I'll take it for a cost of 37
+Agent 2 says: I'll take it for a cost of 38
+Agent 3 says: I'll take it for a cost of 30
+Agent 4 says: I'll take it for a cost of 42
+>>> WINNER: Task #8 assigned to Agent 3 <<<
+
+>> Total Work Done: 8 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#####-----]         |  50%    | 3        | STEADY_STATE   
+S-02  | [####------]         |  49%    | 4        | STEADY_STATE   
+S-03  | [######----]         |  60%    | 1        | STEADY_STATE   
+S-04  | [####------]         |  47%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 9 of 15 ---
+
+>>> New Task #9 Announced! | PRIORITY: 5/10 <<<
+Agent 1 says: I'll take it for a cost of 48
+Agent 2 says: I'll take it for a cost of 49
+Agent 3 says: I'll take it for a cost of 37
+Agent 4 says: I'll take it for a cost of 47
+>>> WINNER: Task #9 assigned to Agent 3 <<<
+
+>> Total Work Done: 9 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [####------]         |  43%    | 3        | STEADY_STATE   
+S-02  | [####------]         |  40%    | 4        | STEADY_STATE   
+S-03  | [#####-----]         |  55%    | 2        | STEADY_STATE   
+S-04  | [####------]         |  46%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 10 of 15 ---
+
+>>> New Task #10 Announced! | PRIORITY: 3/10 <<<
+Agent 1 says: I'll take it for a cost of 67
+Agent 2 says: I'll take it for a cost of 72
+Agent 3 says: I'll take it for a cost of 53
+Agent 4 says: I'll take it for a cost of 60
+>>> WINNER: Task #10 assigned to Agent 3 <<<
+
+>> Total Work Done: 10 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [###-------]         |  36%    | 3        | STEADY_STATE   
+S-02  | [###-------]         |  31%    | 4        | STEADY_STATE   
+S-03  | [####------]         |  48%    | 3        | STEADY_STATE   
+S-04  | [####------]         |  45%    | 0        | STEADY_STATE   
+================================================================================
+
+--- Step 11 of 15 ---
+
+>>> New Task #11 Announced! | PRIORITY: 9/10 <<<
+Agent 1 says: I'll take it for a cost of 43
+Agent 2 says: I'll take it for a cost of 47
+Agent 3 says: I'll take it for a cost of 35
+Agent 4 says: I'll take it for a cost of 35
+>>> WINNER: Task #11 assigned to Agent 3 <<<
+[!] CRITICAL MISSION: Agent 3 engaged in high-risk task.
+[!] OFFLOAD: Task moved from Agent 1 to Agent 4
+[!] OFFLOAD: Task moved from Agent 2 to Agent 4
+
+>> Total Work Done: 11 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [##--------]         |  29%    | 2        | STEADY_STATE   
+S-02  | [##--------]         |  22%    | 3        | STEADY_STATE   
+S-03  | [###-------]         |  39%    | 4        | STEADY_STATE   
+S-04  | [####------]         |  44%    | 2        | STEADY_STATE   
+================================================================================
+
+--- Step 12 of 15 ---
+
+>>> New Task #12 Announced! | PRIORITY: 8/10 <<<
+Agent 1 says: I'll take it for a cost of 50
+Agent 2 says: I'll take it for a cost of 56
+Agent 3 says: I'll take it for a cost of 45
+Agent 4 says: I'll take it for a cost of 40
+>>> WINNER: Task #12 assigned to Agent 4 <<<
+[!] OFFLOAD: Task moved from Agent 1 to Agent 4
+[!] EMERGENCY: Agent 2 abandoned 3 tasks to Agent 4
+
+>> Total Work Done: 12 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [##--------]         |  24%    | 1        | STEADY_STATE   
+S-02  | [#---------]         |  15%    | 0        | STEADY_STATE   
+S-03  | [###-------]         |  30%    | 4        | STEADY_STATE   
+S-04  | [###-------]         |  37%    | 7        | STEADY_STATE   
+================================================================================
+
+--- Step 13 of 15 ---
+
+>>> New Task #13 Announced! | PRIORITY: 9/10 <<<
+Agent 1 says: I'll take it for a cost of 108
+Agent 2 says: I'll take it for a cost of 121
+Agent 3 says: I'll take it for a cost of 101
+Agent 4 says: I'll take it for a cost of 92
+>>> WINNER: Task #13 assigned to Agent 4 <<<
+[!] CRITICAL MISSION: Agent 4 engaged in high-risk task.
+[!] OFFLOAD: Task moved from Agent 4 to Agent 1
+
+>> Total Work Done: 13 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [##--------]         |  21%    | 2        | CRITICAL_SURVIVAL
+S-02  | [#---------]         |  14%    | 0        | CRITICAL_SURVIVAL
+S-03  | [##--------]         |  21%    | 4        | CRITICAL_SURVIVAL
+S-04  | [##--------]         |  20%    | 7        | CRITICAL_SURVIVAL
+================================================================================
+
+--- Step 14 of 15 ---
+
+>>> New Task #14 Announced! | PRIORITY: 10/10 <<<
+Agent 1 says: I'll take it for a cost of 106
+Agent 2 says: I'll take it for a cost of 114
+Agent 3 says: I'll take it for a cost of 106
+Agent 4 says: I'll take it for a cost of 109
+>>> WINNER: Task #14 assigned to Agent 1 <<<
+[!] CRITICAL MISSION: Agent 1 engaged in high-risk task.
+[!] EMERGENCY: Agent 3 abandoned 4 tasks to Agent 1
+[!] EMERGENCY: Agent 4 abandoned 3 tasks to Agent 1
+
+>> Total Work Done: 14 units <<
+
+Press ENTER to proceed to the next step...
+
+
+================================ SWARM DASHBOARD ================================
+ID    | Battery Status       | Level    | Tasks    | Policy         
+--------------------------------------------------------------------------------
+S-01  | [#---------]         |  14%    | 10       | CRITICAL_SURVIVAL
+S-02  | [#---------]         |  13%    | 0        | CRITICAL_SURVIVAL
+S-03  | [#---------]         |  12%    | 0        | CRITICAL_SURVIVAL
+S-04  | [----------]         |   5%    | 4        | CRITICAL_SURVIVAL
+================================================================================
+
+--- Step 15 of 15 ---
+
+>>> New Task #15 Announced! | PRIORITY: 10/10 <<<
+Agent 2 says: I'll take it for a cost of 116
+Agent 3 says: I'll take it for a cost of 117
+Agent 4 says: I'll take it for a cost of 128
+>>> WINNER: Task #15 assigned to Agent 2 <<<
+[!] CRITICAL MISSION: Agent 2 engaged in high-risk task.
+[!] EMERGENCY: Agent 2 abandoned 1 tasks to Agent 3
+
+>> Total Work Done: 15 units <<
+
+Press ENTER to proceed to the next step...
+
+
+--- FINAL RESULTS (Enhanced) ---
+TOTAL_WORK_DONE: 15
+TOTAL_ENERGY_SPENT: 300
+EFFICIENCY: 0.05
+==============================================================================

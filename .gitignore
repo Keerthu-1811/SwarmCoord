@@ -1,0 +1,27 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Local editor and workspace folders
+.history/
+.idea/
+.project
+.settings/
+.vscode/ipch/
+.vscode/.browse.vc.db
+.vscode/*.suo
+.vscode/*.user
+.vscode/*.userossc
+.vscode/*.sln
+.vscode/*.vcsproj
+.vscode/*.filters
